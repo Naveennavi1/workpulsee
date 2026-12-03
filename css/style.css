@@ -1,0 +1,1153 @@
+/* ==========================================
+   WORKPULSE - PROFESSIONAL TASK MANAGER
+========================================== */
+
+
+/* 1. ROOT VARIABLES */
+
+:root {
+
+    --primary: #4776D0;
+    --primary-dark: #315EBA;
+
+    --background: #EAF0F8;
+    --surface: #F8FAFE;
+    --surface-secondary: #E1E9F5;
+
+    --header-bg: #172B4D;
+
+    --text-primary: #263752;
+    --text-secondary: #71819A;
+
+    --border: #DCE5F1;
+
+    --success: #269B70;
+    --danger: #DC6464;
+
+    --shadow: 0 5px 20px rgba(38, 55, 82, 0.06);
+
+}
+
+/* 2. GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+
+    background: var(--background);
+
+    color: var(--text-primary);
+
+    min-height: 100vh;
+
+}
+
+
+
+/* 3. MAIN CONTAINER */
+
+.container {
+
+    max-width: 1150px;
+
+    margin: 35px auto;
+
+    padding: 0 25px;
+
+}
+
+/* 4. HEADER */
+
+/* =====================================
+   PROFESSIONAL TASKFLOW HEADER
+===================================== */
+
+.header {
+    width: 100%;
+    min-height: 220px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 40px;
+
+    background: #172B4D;
+    border-radius: 18px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0 8px 25px rgba(23, 43, 77, 0.12);
+}
+
+
+/* LEFT SECTION */
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+
+/* LOGO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.brand-logo {
+    width: 115px;
+    height: auto;
+
+    display: block;
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+
+/* WELCOME MESSAGE */
+
+.welcome-message h2 {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.welcome-message p {
+    color: #C5D3E8;
+    font-size: 13px;
+}
+
+
+/* RIGHT SECTION */
+
+.header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 18px;
+}
+
+
+/* DATE */
+
+.date-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 18px;
+
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.22);
+
+    border-radius: 10px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* STATUS */
+
+.header-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #D4E0F1;
+    font-size: 12px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+
+    background: #4ADE80;
+    border-radius: 50%;
+}
+
+
+/* 5. STATISTICS */
+
+.statistics {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+    margin-bottom: 32px;
+}
+
+.stat-card {
+    background: var(--surface);
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+
+    transition: all 0.25s ease;
+
+    border-top: 3px solid var(--primary);
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.07);
+}
+
+.stat-card h3 {
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    font-size: 32px;
+
+    font-weight: 750;
+
+    color: var(--text-primary);
+}
+
+
+/* 6. TASK INPUT SECTION */
+
+.task-input-section {
+    background: var(--surface);
+
+    padding: 28px;
+
+    border-radius: 15px;
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+
+    margin-bottom: 25px;
+}
+
+.task-input-section h2 {
+    font-size: 21px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    color: var(--text-primary);
+}
+
+#taskForm {
+    display: flex;
+
+    gap: 14px;
+}
+
+#taskInput {
+    flex: 1;
+
+    padding: 15px 18px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color: var(--text-primary);
+
+    background: #fafbff;
+
+    transition: all 0.2s ease;
+}
+
+#taskInput::placeholder {
+    color: #94a3b8;
+}
+
+#taskInput:focus {
+    border-color: var(--primary);
+
+    background: white;
+
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.09);
+}
+
+#addTaskBtn {
+    padding: 14px 25px;
+
+    background: var(--primary);
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+#addTaskBtn:hover {
+    background: var(--primary-dark);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.2);
+}
+
+
+/* 7. FILTER BUTTONS */
+
+.filter-section {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+.filter-btn {
+    padding: 10px 23px;
+
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: 9px;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    color: var(--primary);
+
+    border-color: var(--primary);
+}
+
+.filter-btn.active {
+    background: var(--primary);
+
+    color: white;
+
+    border-color: var(--primary);
+
+    box-shadow: 0 3px 10px rgba(37, 99, 235, 0.18);
+}
+
+
+/* 8. TASK LIST */
+
+.task-list-section {
+    margin-bottom: 35px;
+}
+
+#taskList {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 13px;
+}
+
+
+/* 9. INDIVIDUAL TASK CARD */
+
+.task-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: var(--surface);
+
+    padding: 19px 22px;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+
+    transition: all 0.2s ease;
+}
+
+.task-card:hover {
+    border-color: #bfdbfe;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.task-card span {
+    flex: 1;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    color: #334155;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* COMPLETED TASK */
+
+.task-card.completed span {
+    text-decoration: line-through;
+
+    color: #94a3b8;
+}
+
+
+/* 10. TASK ACTION BUTTONS */
+
+.task-card button {
+    padding: 9px 14px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.complete-btn {
+    background: var(--success-bg);
+
+    color: var(--success);
+}
+
+.complete-btn:hover {
+    background: #bbf7d0;
+}
+
+.edit-btn {
+    background: var(--primary-light);
+
+    color: var(--primary);
+}
+
+.edit-btn:hover {
+    background: #dbeafe;
+}
+
+.delete-btn {
+    background: var(--danger-bg);
+
+    color: var(--danger);
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+
+
+/* 11. EMPTY TASK MESSAGE */
+
+.empty-message {
+    text-align: center;
+
+    padding: 35px 20px;
+
+    background: white;
+
+    border: 1px dashed #cbd5e1;
+
+    border-radius: 12px;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+}
+
+
+/* 12. DAILY QUOTE SECTION */
+
+.quote-section {
+    position: relative;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        #172554,
+        #1e40af,
+        #2563eb
+    );
+
+    color: white;
+
+    padding: 38px 30px;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.15);
+}
+
+.quote-section h2 {
+    font-size: 22px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+#quoteText {
+    max-width: 700px;
+
+    margin: 0 auto 15px;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    font-weight: 400;
+
+    font-style: italic;
+}
+
+#quoteAuthor {
+    font-size: 13px;
+
+    color: #bfdbfe;
+
+    margin-bottom: 23px;
+}
+
+#refreshQuote {
+    padding: 11px 22px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    border-radius: 9px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+#refreshQuote:hover {
+    background: white;
+
+    color: var(--primary);
+}
+
+
+/* 13. BUTTON FOCUS */
+
+button:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.3);
+
+    outline-offset: 3px;
+}
+
+
+/* 14. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .container {
+    width: min(1150px, calc(100% - 40px));
+
+    margin: 35px auto;
+
+    padding: 0;
+}
+
+    .header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+
+        gap: 13px;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    #taskForm {
+        flex-direction: column;
+    }
+
+    #addTaskBtn {
+        width: 100%;
+    }
+
+    .filter-section {
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        flex: 1;
+
+        padding: 10px;
+    }
+
+    .task-card {
+        flex-wrap: wrap;
+
+        padding: 16px;
+    }
+
+    .task-card span {
+        flex-basis: 100%;
+
+        margin-bottom: 5px;
+    }
+
+    .quote-section {
+        padding: 28px 20px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .task-card {
+        gap: 8px;
+    }
+
+    .task-card button {
+        flex: 1;
+
+        padding: 9px 7px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* 15. SMOOTH SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
+/* =====================================
+   SOFT BLUE-GREY CARDS
+===================================== */
+
+.stat-card,
+.task-input-section,
+.task-card,
+.empty-message {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+}
+
+
+/* STATISTICS */
+
+.stat-card {
+
+    border-top: 3px solid #7899D8;
+
+    box-shadow: var(--shadow);
+
+}
+
+
+/* INPUT */
+
+#taskInput {
+
+    background: #EDF2FA;
+
+    border: 1px solid #D5DFED;
+
+}
+
+
+/* TASK CARDS */
+
+.task-card {
+
+    background: #F8FAFE;
+
+    border-radius: 12px;
+
+}
+
+
+/* FILTER BUTTONS */
+
+.filter-btn {
+
+    background: #F8FAFE;
+
+    border-color: #D5DFED;
+
+}
+
+
+/* ACTIVE FILTER */
+
+.filter-btn.active {
+
+    background: #4776D0;
+
+    color: white;
+
+}
+
+
+/* RESPONSIVE HEADER */
+
+@media (max-width: 768px) {
+
+    .header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 25px;
+
+        padding: 25px;
+
+    }
+
+    .header-right {
+
+        align-items: flex-start;
+
+    }
+
+}
+/* TASKFLOW BRAND LOGO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.brand-logo {
+    width: 175px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+/* Responsive logo */
+
+@media (max-width: 768px) {
+    .brand-logo {
+        width: 155px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+/* TABLETS */
+
+@media screen and (max-width: 1024px) {
+
+    .container {
+        max-width: 95%;
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .header {
+        padding: 25px;
+    }
+
+    .statistics {
+        gap: 15px;
+    }
+
+}
+
+
+/* MOBILE DEVICES */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        margin: 15px auto;
+        padding: 0 15px;
+    }
+
+    /* HEADER */
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 22px;
+        border-radius: 14px;
+    }
+
+    .header-left {
+        width: 100%;
+    }
+
+    .brand {
+        margin-bottom: 15px;
+    }
+
+    .brand-logo {
+        width: 95px;
+        height: 44px;
+    }
+
+    .welcome-message h2 {
+        font-size: 20px;
+    }
+
+    .welcome-message p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .header-right {
+        width: 100%;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .date-badge {
+        font-size: 11px;
+        padding: 9px 12px;
+    }
+
+
+    /* STATISTICS */
+
+    .statistics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .stat-card h3 {
+        font-size: 12px;
+    }
+
+    .stat-card p {
+        font-size: 26px;
+    }
+
+
+    /* TASK INPUT */
+
+    .task-input-section {
+        padding: 20px;
+    }
+
+    #taskForm {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #taskInput {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #addTaskBtn {
+        width: 100%;
+    }
+
+
+    /* FILTERS */
+
+    .filter-section {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        flex: 1;
+        min-width: 85px;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+
+    /* TASK CARDS */
+
+    .task-card {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        padding: 15px;
+    }
+
+    .task-card span {
+        flex-basis: 100%;
+        margin-bottom: 5px;
+        font-size: 13px;
+    }
+
+    .task-card button {
+        flex: 1;
+        padding: 9px 7px;
+        font-size: 11px;
+    }
+
+
+    /* QUOTE */
+
+    .quote-section {
+        padding: 25px 18px;
+    }
+
+    .quote-section h2 {
+        font-size: 19px;
+    }
+
+    #quoteText {
+        font-size: 14px;
+    }
+
+}
+
+
+/* SMALL MOBILE DEVICES */
+
+@media screen and (max-width: 400px) {
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .header {
+        padding: 18px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+
+    .task-input-section {
+        padding: 16px;
+    }
+
+    .filter-btn {
+        min-width: 0;
+        padding: 9px 5px;
+    }
+
+    .task-card {
+        gap: 7px;
+    }
+
+    .task-card button {
+        font-size: 10px;
+        padding: 9px 5px;
+    }
+
+}
+
+
+/* PREVENT HORIZONTAL OVERFLOW */
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+@media (max-width: 768px) {
+
+    .container {
+        width: calc(100% - 24px);
+        margin: 15px auto;
+    }
+
+    .header {
+        min-height: auto;
+        padding: 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .header-left {
+        width: 100%;
+    }
+
+    .brand-logo {
+        width: 95px;
+    }
+
+    .welcome-message h2 {
+        font-size: 21px;
+    }
+
+    .header-right {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .date-badge {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .header {
+        padding: 18px;
+    }
+
+    .brand-logo {
+        width: 85px;
+    }
+
+    .welcome-message h2 {
+        font-size: 19px;
+    }
+
+    .date-badge {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+}
+/* WORKPULSE BRANDING */
+
+.site-name {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    margin-bottom: 2px;
+}
+
+.site-motto {
+    color: #8FB8F5;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+/* WELCOME MESSAGE */
+
+.welcome-text h2 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.welcome-text p {
+    color: #C5D3E8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .site-name {
+        font-size: 25px;
+    }
+
+    .site-motto {
+        font-size: 11px;
+        margin-bottom: 17px;
+    }
+
+    .welcome-text h2 {
+        font-size: 19px;
+    }
+}

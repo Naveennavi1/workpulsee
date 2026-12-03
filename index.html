@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager | Stay Organized</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Header Section -->
+        <!-- PROFESSIONAL HEADER -->
+<!-- PROFESSIONAL HEADER -->
+<header class="header">
+    
+    <div class="header-left">
+
+        <div class="brand">
+            <img
+                src="assets/craete_a_logo_for_workpulse_Plan_Focus_Flow.jpg"
+                alt="Taskflow Logo"
+                class="brand-logo"
+            >
+        </div>
+
+        <div class="welcome-message">
+
+    <h1 class="site-name">WorkPulse</h1>
+
+    <p class="site-motto">Plan. Focus. Flow.</p>
+
+    
+</div>
+
+    </div>
+
+    <div class="header-right">
+
+        <div class="date-badge">
+            <span>📅</span>
+            <span id="currentDate"></span>
+        </div>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            Your workspace is ready
+        </div>
+
+    </div>
+
+</header>
+
+
+        <!-- Statistics Section -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Add Task Section -->
+        <section class="task-input-section">
+
+            <h2>My Tasks</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                >
+
+                <button type="submit" id="addTaskBtn">
+                    + Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+            <button class="filter-btn" data-filter="pending">
+                Pending
+            </button>
+
+        </section>
+
+
+        <!-- Task List Section -->
+        <section class="task-list-section">
+
+            <div id="taskList">
+
+                <!-- Tasks will be dynamically displayed here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- Daily Quote Section -->
+        <section class="quote-section">
+
+            <h2>Daily Inspiration</h2>
+
+            <p id="quoteText">
+                Loading your daily inspiration...
+            </p>
+
+            <p id="quoteAuthor"></p>
+
+            <button id="refreshQuote">
+                New Quote
+            </button>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+
+</html>
